@@ -68,6 +68,7 @@ console.log(`posts: ${posts.length}`);
 byAge.forEach((post, i) => console.log(`  ${i + 1}. ${post.url}`));
 console.log("checks: canonical URLs, single account, unique ids — ok");
 console.log("scoring: 2 x reposts + 2 x quotes + likes, summed over posts");
+console.log("deadline: 2026-12-16T20:00:00Z (2026-12-17 04:00 Asia/Shanghai)");
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (outDir) {
