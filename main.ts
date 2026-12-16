@@ -67,6 +67,7 @@ console.log(`account: @${posts[0].handle}`);
 console.log(`posts: ${posts.length}`);
 byAge.forEach((post, i) => console.log(`  ${i + 1}. ${post.url}`));
 console.log("checks: canonical URLs, single account, unique ids — ok");
+console.log("scoring: 2 x reposts + 2 x quotes + likes, summed over posts");
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (outDir) {
